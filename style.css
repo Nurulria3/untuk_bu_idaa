@@ -5,7 +5,7 @@
 
 body {
     margin: 0;
-    font-family: 'Comic Sans MS', cursive;
+    font-family: 'Comic Sans MS';
     background: linear-gradient(
         135deg,
         #ffe0ec,
@@ -36,13 +36,13 @@ body {
 }
 
 h1 {
-    font-size: clamp(30px, 6vw, 45px);
+    font-size: clamp(40px, 6vw, 55px);
     color: #ed5b98;
     text-shadow: 2px 3px #ffd0e1;
 }
 
 .subtitle {
-    font-size: 18px;
+    font-size: 25px;
     color: #9c6384;
 }
 
@@ -73,7 +73,7 @@ button {
     border: none;
     padding: 14px 25px;
     border-radius: 30px;
-    font-size: 17px;
+    font-size: 30px;
     cursor: pointer;
     margin-top: 20px;
     box-shadow: 0 5px #d85c91;
@@ -141,7 +141,7 @@ button:hover {
 
 .footer {
     margin-top: 25px;
-    font-size: 15px;
+    font-size: 25px;
     color: #b56b8c;
 }
 
