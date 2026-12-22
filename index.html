@@ -23,17 +23,17 @@
             Untuk Mamaku Tersayang 💕
         </p>
 
-        <img id="fotoUtama"
-        src="https://placehold.co/300x300/ffd6e7/da6096?text=Foto+Ibu"
-        class="main-photo" alt="Foto Ibu">
+        
+        <div class="foto-utama">
+    <img
+        id="fotoUtama"
+        src="gambar/ibu.jpg"
+        alt="Foto Ibu">
+</div>
+
 
         <br>
 
-        <label class="upload">
-            📷 Masukkan Foto Ibu
-            <input type="file" accept="image/*"
-            onchange="foto(event)" hidden>
-        </label>
 
         <h2>💌Teruntuk Mamaku Bu Ida 💌</h2>
 
@@ -72,13 +72,11 @@
 
         <h2>📸 Our Sweet Memories</h2>
 
-        <p>Tambahkan foto-foto kenangan bersama Mama!</p>
-
-        <label class="upload">
-            ➕ Tambahkan Foto Kenangan
-            <input type="file" accept="image/*"
-            multiple onchange="galeri(event)" hidden>
-        </label>
+       <div class="gallery">
+    <img src="gambar/kenangan1.jpg" alt="Kenangan 1">
+    <img src="gambar/kenangan2.jpg" alt="Kenangan 2">
+    <img src="gambar/kenangan3.jpg" alt="Kenangan 3">
+</div>
 
         <div class="gallery" id="galeri"></div>
 

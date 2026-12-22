@@ -46,14 +46,22 @@ h1 {
     color: #9c6384;
 }
 
-.main-photo {
-    width: 220px;
-    height: 220px;
+.foto-utama {
+    width: 190px;
+    height: 190px;
+    margin: 25px auto;
     border-radius: 50%;
-    object-fit: cover;
-    border: 8px solid #ffb6d1;
+    overflow: hidden;
+    border: 6px solid #ffacd0;
     box-shadow: 0 5px 15px #e9a2bd;
-    margin: 20px;
+}
+
+.foto-utama img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+    display: block;
 }
 
 .upload {
@@ -160,4 +168,10 @@ button:hover {
         width: 185px;
         height: 185px;
     }
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
 }
