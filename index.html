@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Hari Ibu 💗</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="hiasan">🌷💗🌸💐🌷</div>
+
+        <h1>Selamat Hari Ibu Bu idaa!</h1>
+
+        <p class="subtitle">
+            Untuk Mamaku Tersayang 💕
+        </p>
+
+        <img id="fotoUtama"
+        src="https://placehold.co/300x300/ffd6e7/da6096?text=Foto+Ibu"
+        class="main-photo" alt="Foto Ibu">
+
+        <br>
+
+        <label class="upload">
+            📷 Masukkan Foto Ibu
+            <input type="file" accept="image/*"
+            onchange="foto(event)" hidden>
+        </label>
+
+        <h2>💌Teruntuk Mamaku Bu Ida 💌</h2>
+
+        <p>
+            Terima kasih sudah menjadi ibu dari dua anak ini hehe,<br>semoga sehat selalu ya ma dan sudah 23 tahun lohh mama jadi ibu yang kuat.</p>
+
+        <button onclick="kejutan()">
+            🎁 Buka Surat Spesial!
+        </button>
+
+        <div class="message" id="pesan">
+
+            <h2>💗 Untuk Mama 💗</h2>
+
+            <p>
+                Selamat Hari Ibu! 🌷
+
+                <br><br>
+                Terima kasih untuk setiap doa doa-nya selama ini, setiap pengorbanan yang mungkin tidak pernah terlihat, dan setiap kasih sayang yang selalu Mama berikan hihi, walupun kadang marah-marah ups hehe
+
+                <br><br>
+               Maaf jika terkadang kami masih sering membuat Mama khawatir, lelah, bersedih, atau marah
+                <br><br>
+                Aku mungkin gak bisa mngomong langsung, tetapi aku sangat menyayangi Mama muach.
+
+                <br><br>
+                Semoga Mama selalu sehat, bahagia, panjang umur, diberikan kesabaran yang besar dan selalu berada dalam lindungan Allah SWT.
+
+                <br><br>
+                <strong>SARANGHAE MAA! 💗</strong>
+            </p>
+
+            🌷💐🧸💝🌸
+
+        </div>
+
+        <h2>📸 Our Sweet Memories</h2>
+
+        <p>Tambahkan foto-foto kenangan bersama Mama!</p>
+
+        <label class="upload">
+            ➕ Tambahkan Foto Kenangan
+            <input type="file" accept="image/*"
+            multiple onchange="galeri(event)" hidden>
+        </label>
+
+        <div class="gallery" id="galeri"></div>
+
+        <div class="footer">
+            Dibuat dengan penuh cinta untuk Bu Ida 💗
+            <br>
+            🌸 Selamat Hari Ibu 🌸
+        </div>
+
+    </div>
+</div>
+
+<!-- Menghubungkan JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

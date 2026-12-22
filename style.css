@@ -1,0 +1,163 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(
+        135deg,
+        #ffe0ec,
+        #fff0d9,
+        #eadcff
+    );
+    color: #a83e70;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.88);
+    border: 5px dotted #ff9fc4;
+    border-radius: 35px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 30px #e99bb855;
+}
+
+.hiasan {
+    font-size: 40px;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 45px);
+    color: #ed5b98;
+    text-shadow: 2px 3px #ffd0e1;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #9c6384;
+}
+
+.main-photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #ffb6d1;
+    box-shadow: 0 5px 15px #e9a2bd;
+    margin: 20px;
+}
+
+.upload {
+    display: inline-block;
+    background: #ffacd0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+}
+
+button {
+    background: #f47eae;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px #d85c91;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    background: #e85b98;
+}
+
+.message {
+    display: none;
+    background: #fff0f6;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 25px;
+    line-height: 1.8;
+    animation: muncul 1s;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px #e7a2bb;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: terbang 6s linear forwards;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes terbang {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 15px;
+    color: #b56b8c;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .container {
+        margin: 12px auto;
+        padding: 12px;
+    }
+
+    .card {
+        padding: 22px 12px;
+    }
+
+    .main-photo {
+        width: 185px;
+        height: 185px;
+    }
+}
